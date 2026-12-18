@@ -24,6 +24,9 @@ jobs:
           NEXT_PUBLIC_STORAGE_TYPE: redis
           NEXT_PUBLIC_SITE_NAME: LunaTV
           SITE_BASE: https://yanshen.pp.ua
+          REDIS_URL: redis://127.0.0.1:26379
+          USERNAME: admin
+          PASSWORD: build-placeholder
         run: pnpm build
       - name: Package standalone
         run: |
